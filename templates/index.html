@@ -16,7 +16,7 @@
                             {%- if not loop.last -%}
                                 &comma;
                             {%- endif -%}
-                            {%- if author.contribution -%}
+                            {%- if author.star -%}
                                 <sup><small>*</small></sup>
                             {%- endif -%}
                             {%- if not loop.last -%}
@@ -25,9 +25,9 @@
                         {% endfor %}
                     </span>
                 </h2>
-                {% if this.extra.contribution %}
+                {% if this.extra.star %}
                     <p>
-                        <sup><small>*</small></sup>{{ this.extra.contribution }}
+                        <sup><small>*</small></sup>{{ this.extra.star }}
                     </p>
                 {% endif %}
                 <div>
